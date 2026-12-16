@@ -2,6 +2,8 @@
 
 Unmodified mirror of the last community MinIO images, used only by [Projekt-Manager](https://github.com/Projekt-Manager-Org/Projekt-Manager)'s dev stack and CI. Upstream is archived and its images are gone from Docker Hub and quay.io — see [ADR-0003](https://github.com/Projekt-Manager-Org/Projekt-Manager/blob/main/docs/adr/0003-deployment-infrastructure-vps-docker-compose-github-actions.md).
 
+Not used by Projekt-Manager's `main` since 2026-12-16: its dev stack and CI moved to Silo, a maintained MinIO fork ([ADR-0022 § Amendments](https://github.com/Projekt-Manager-Org/Projekt-Manager/blob/main/docs/adr/0022-binary-storage-b2-compliance-object-lock.md#amendments)). Kept as a fallback should Silo's images disappear, and for older commits, which still pull these images.
+
 **Do not delete** this repo, its release, or the packages below: they are the last published copy.
 
 ## Images
